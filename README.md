@@ -1,4 +1,4 @@
-**Idiomas:** [Português](README.pt.md)
+[![arckhe-claudebot — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claudebot/)
 
 # ClaudeClaw
 
